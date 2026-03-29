@@ -24,3 +24,23 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* 타마마 뽈뽈뽈 바운스 애니메이션! */
+@keyframes tamama-bounce {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  25% {
+    transform: translateY(-8px);
+  }
+  50% {
+    transform: translateY(0px);
+  }
+  75% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-tamama-bounce {
+  animation: tamama-bounce 1.2s ease-in-out infinite;
+}
